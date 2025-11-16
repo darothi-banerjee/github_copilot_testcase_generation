@@ -5,6 +5,8 @@ The pipeline begins with natural-language requirements, converts them into struc
 
 This project showcases how AI can augment QA workflows while preserving the structure and consistency needed for automation pipelines.
 
+<video src="demo.MOV" controls width="800"></video>
+
 ---
 
 # Repository Structure
