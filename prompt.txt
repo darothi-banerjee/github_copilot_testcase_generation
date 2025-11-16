@@ -1,0 +1,11 @@
+Generate comprehensive user acceptance test cases for the requirement provided in uat_requirement.txt.
+Each test case must include the following fields exactly as named:
+Test Case ID, Title, Objective, Pre-conditions, Test Steps, Expected Result, and Priority.
+
+Output format requirements:
+Return valid JSON (an array of objects).
+The Pre-conditions and Test Steps fields must be arrays of strings.
+Use clear, sequential numbering for Test Case ID (e.g., UAT001, UAT002, …).
+Ensure coverage of both positive and negative end-to-end user flows.
+Do not include any extra commentary, markdown, or text outside the JSON.
+Save the result to a new file named uat_test_cases.json.

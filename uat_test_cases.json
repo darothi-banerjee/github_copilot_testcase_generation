@@ -1,0 +1,195 @@
+[
+  {
+    "Test Case ID": "UAT001",
+    "Title": "Search Restaurants by Cuisine, Location, or Name",
+    "Objective": "Verify that the user can search for restaurants using cuisine, location, or name.",
+    "Pre-conditions": [
+      "User is on the homepage of the online food delivery website."
+    ],
+    "Test Steps": [
+      "Navigate to the search bar.",
+      "Enter a cuisine (e.g., 'Italian') and observe results.",
+      "Enter a location (e.g., 'Downtown') and observe results.",
+      "Enter a restaurant name (e.g., 'Pizza Palace') and observe results."
+    ],
+    "Expected Result": "Relevant restaurants matching the search criteria are displayed.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT002",
+    "Title": "Add and Remove Items from Cart",
+    "Objective": "Verify that the user can add and remove food items from the cart.",
+    "Pre-conditions": [
+      "User is logged in.",
+      "User has searched and found a restaurant."
+    ],
+    "Test Steps": [
+      "Select a restaurant.",
+      "Add one or more food items to the cart.",
+      "Remove an item from the cart."
+    ],
+    "Expected Result": "Items are added and removed from the cart as expected.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT003",
+    "Title": "Dynamic Total Price Update",
+    "Objective": "Verify that the total price updates dynamically after every add or remove action in the cart.",
+    "Pre-conditions": ["User has added at least one item to the cart."],
+    "Test Steps": [
+      "Add an item to the cart and observe the total price.",
+      "Remove an item from the cart and observe the total price."
+    ],
+    "Expected Result": "Total price updates immediately after each add or remove action.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT004",
+    "Title": "Apply Valid Coupon and See Discount",
+    "Objective": "Verify that the user can apply a valid coupon and see the discount reflected in the final total.",
+    "Pre-conditions": [
+      "User has items in the cart.",
+      "A valid coupon code is available."
+    ],
+    "Test Steps": [
+      "Proceed to the cart.",
+      "Enter a valid coupon code.",
+      "Apply the coupon."
+    ],
+    "Expected Result": "Discount is applied and reflected in the final total price.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT005",
+    "Title": "Apply Invalid Coupon",
+    "Objective": "Verify that the system handles invalid coupon codes gracefully.",
+    "Pre-conditions": ["User has items in the cart."],
+    "Test Steps": [
+      "Proceed to the cart.",
+      "Enter an invalid coupon code.",
+      "Attempt to apply the coupon."
+    ],
+    "Expected Result": "An error message is displayed and no discount is applied.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "UAT006",
+    "Title": "Successful Payment with Credit/Debit Card",
+    "Objective": "Verify that the user can complete payment successfully using a credit or debit card.",
+    "Pre-conditions": [
+      "User has items in the cart.",
+      "A valid payment card is available."
+    ],
+    "Test Steps": [
+      "Proceed to checkout.",
+      "Select credit/debit card as payment option.",
+      "Enter valid card details.",
+      "Complete the payment."
+    ],
+    "Expected Result": "Payment is successful and order confirmation page is displayed.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT007",
+    "Title": "Successful Payment with UPI",
+    "Objective": "Verify that the user can complete payment successfully using UPI.",
+    "Pre-conditions": [
+      "User has items in the cart.",
+      "A valid UPI ID is available."
+    ],
+    "Test Steps": [
+      "Proceed to checkout.",
+      "Select UPI as payment option.",
+      "Enter valid UPI ID and approve payment.",
+      "Complete the payment."
+    ],
+    "Expected Result": "Payment is successful and order confirmation page is displayed.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT008",
+    "Title": "Successful Payment with Wallet",
+    "Objective": "Verify that the user can complete payment successfully using a wallet.",
+    "Pre-conditions": [
+      "User has items in the cart.",
+      "Sufficient wallet balance is available."
+    ],
+    "Test Steps": [
+      "Proceed to checkout.",
+      "Select wallet as payment option.",
+      "Confirm payment using wallet balance."
+    ],
+    "Expected Result": "Payment is successful and order confirmation page is displayed.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT009",
+    "Title": "Payment Failure Handling",
+    "Objective": "Verify that the system handles failed payment transactions gracefully and allows retry.",
+    "Pre-conditions": [
+      "User has items in the cart.",
+      "User attempts payment with invalid or insufficient details."
+    ],
+    "Test Steps": [
+      "Proceed to checkout.",
+      "Select any payment option.",
+      "Enter invalid payment details or simulate payment failure.",
+      "Attempt to complete the payment."
+    ],
+    "Expected Result": "An error message is displayed and user is given the option to retry payment.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT010",
+    "Title": "Order Confirmation and Tracking",
+    "Objective": "Verify that after successful payment, the order confirmation page displays unique order ID, estimated delivery time, and track order button.",
+    "Pre-conditions": ["User has completed a successful payment."],
+    "Test Steps": [
+      "Complete a payment successfully.",
+      "Observe the order confirmation page."
+    ],
+    "Expected Result": "Order confirmation page shows unique order ID, estimated delivery time, and a 'Track Order' button.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT011",
+    "Title": "Order Appears in My Orders Section",
+    "Objective": "Verify that the order details appear under the 'My Orders' section after successful payment.",
+    "Pre-conditions": ["User has completed a successful payment."],
+    "Test Steps": [
+      "Navigate to the 'My Orders' section.",
+      "Check for the most recent order."
+    ],
+    "Expected Result": "Order details are listed under 'My Orders' with correct information.",
+    "Priority": "High"
+  },
+  {
+    "Test Case ID": "UAT012",
+    "Title": "Responsive UI on Desktop and Mobile",
+    "Objective": "Verify that the UI is responsive and displays correctly on both desktop and mobile devices.",
+    "Pre-conditions": ["User has access to both desktop and mobile devices."],
+    "Test Steps": [
+      "Open the website on a desktop browser.",
+      "Observe the layout and usability.",
+      "Open the website on a mobile browser.",
+      "Observe the layout and usability."
+    ],
+    "Expected Result": "UI adapts and displays correctly on both desktop and mobile views.",
+    "Priority": "Medium"
+  },
+  {
+    "Test Case ID": "UAT013",
+    "Title": "Concurrent Order Placement Handling",
+    "Objective": "Verify that the system handles concurrent order placements without data mismatch.",
+    "Pre-conditions": [
+      "Multiple users are logged in and ready to place orders."
+    ],
+    "Test Steps": [
+      "User A and User B add items to their carts simultaneously.",
+      "Both users proceed to checkout and complete payment at the same time.",
+      "Check order details for both users."
+    ],
+    "Expected Result": "Each user’s order is processed correctly without data mismatch or cross-over.",
+    "Priority": "High"
+  }
+]

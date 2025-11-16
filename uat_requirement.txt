@@ -1,0 +1,29 @@
+UAT Requirement (Scenario):
+Application: Online Food Delivery Website (similar to Swiggy or Zomato)
+
+Feature under UAT: Checkout and Payment Flow
+
+Description:
+- The user should be able to select food items from multiple restaurants, add Them to a cart, apply available coupons, and make a successful payment using various payment options such as credit/debit card, UPI, and wallet. Once payment is completed, an order confirmation should be shown with an estimated delivery time and order tracking link.
+
+Acceptance Criteria:
+
+- The user must be able to search for restaurants based on cuisine, location, or name.
+
+- The user must be able to add and remove items from The cart.
+
+- The total price should update dynamically after every add/remove action.
+
+- The user must be able to apply valid coupons and see discounts reflected in The final total.
+
+- The payment gateway must handle successful and failed transactions gracefully.
+
+On successful payment, an order confirmation page should appear with a unique order ID, estimated delivery time, and “Track Order” button.
+
+On payment failure, an error message should be displayed and The user should have The option to retry.
+
+- The order details should also appear under The “My Orders” section once payment is successful.
+
+- The UI should be responsive across desktop and mobile views.
+
+- The system should handle concurrent order placements without data mismatch.
